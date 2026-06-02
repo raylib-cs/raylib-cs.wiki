@@ -1,12 +1,12 @@
 
 ## How is it versioned?
 
-Starting from [v5.0.0](https://github.com/ChrisDill/Raylib-cs/releases/tag/v5.0.0), raylib-cs follows semantic versioning. Versions prior
+Starting from [v5.0.0](https://github.com/raylib-cs/raylib-cs/releases/tag/v5.0.0), raylib-cs follows semantic versioning. Versions prior
 to this used the raylib version plus a build number.
 
 ## Any plans for generating the bindings automatically?
 
-Currently the bindings are handmade. A few attempts at code generation have been made so this could change in the future.
+No plans but open to it if bindings can be generated as they are without a large maintainence burden.
 
 ## Why don't we support net framework using netstandard2.0?
 
